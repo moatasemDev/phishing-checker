@@ -1,0 +1,24 @@
+/* الأنماط الأساسية العامة: ضبط الصندوق، وخط الصفحة وألوانها الافتراضية. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  background: #f2f4f9;
+  color: #182238;
+}
+
+button,
+textarea {
+  font: inherit;
+}

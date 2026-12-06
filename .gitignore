@@ -1,0 +1,5 @@
+.env
+*.key
+node_modules/
+dist/
+Phishing-Checker-Defence-Guide-AR.pdf

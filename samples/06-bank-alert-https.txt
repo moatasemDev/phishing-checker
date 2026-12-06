@@ -1,0 +1,7 @@
+Subject: Unusual sign-in attempt detected
+
+Dear customer,
+
+We detected unauthorized access attempts on your account. Verify your identity immediately or your access will be suspended. Sign in securely at https://secure-bank-verify.example.com/login and enter your password to confirm your identity.
+
+Bank Security Team

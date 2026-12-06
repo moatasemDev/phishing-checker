@@ -1,0 +1,1621 @@
+{
+  "dataset_name": "Phishing Checker Email Evaluation Dataset",
+  "version": "1.0",
+  "language": "English",
+  "description": "200 synthetic email examples for testing a phishing detection system. Contains 100 legitimate and 100 phishing examples. All example domains use reserved example.com subdomains and are not intended as real services.",
+  "total_emails": 200,
+  "class_distribution": {
+    "legitimate": 100,
+    "phishing": 100
+  },
+  "schema": {
+    "id": "Unique email identifier",
+    "label": "Ground-truth class: legitimate or phishing",
+    "subject": "Email subject",
+    "body": "Email body",
+    "category": "Scenario category",
+    "expected_risk": "Expected broad risk level"
+  },
+  "emails": [
+    {
+      "id": "EMAIL-067",
+      "label": "legitimate",
+      "subject": "Monthly newsletter - marketing review",
+      "body": "Hello,\n\nHere is this month's newsletter with product updates, recent articles, and upcoming community events. You can read it whenever convenient. Subscription preferences can be changed from the account settings on our website.\n\nBest,\nCommunity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-188",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-102",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-194",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-112",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-122",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-014",
+      "label": "legitimate",
+      "subject": "Delivery update",
+      "body": "Hello Daniel,\n\nYour parcel is currently in transit. The carrier's official tracking page has the latest delivery estimate. If you were not expecting a parcel, you can ignore this message and check directly with the retailer through its official website.\n\nRegards,\nDelivery Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-003",
+      "label": "legitimate",
+      "subject": "Reminder: team check-in",
+      "body": "Hello team,\n\nA friendly reminder that our regular check-in is scheduled for Wednesday at 1:00 PM. We will review progress, blockers, and the next milestones for the mobile app release workstream.\n\nFeel free to send agenda items before the meeting.\n\nThanks,\nTaylor\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-065",
+      "label": "legitimate",
+      "subject": "Your support request has been received",
+      "body": "Hi Sara,\n\nWe have received your support request and created ticket #4364. Our team will review the details during business hours. You can check the ticket's progress by signing in through the service's usual website.\n\nThere is no need to reply with your password or payment details.\n\nRegards,\nSupport Team",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-045",
+      "label": "legitimate",
+      "subject": "Your support request has been received",
+      "body": "Hi Sara,\n\nWe have received your support request and created ticket #4344. Our team will review the details during business hours. You can check the ticket's progress by signing in through the service's usual website.\n\nThere is no need to reply with your password or payment details.\n\nRegards,\nSupport Team",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-137",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-171",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-129",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-077",
+      "label": "legitimate",
+      "subject": "System maintenance completed",
+      "body": "Hello,\n\nThe scheduled maintenance has been completed. The service is available again. If you continue to experience a problem, please open a support ticket through the normal help center.\n\nRegards,\nIT Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-159",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-168",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-046",
+      "label": "legitimate",
+      "subject": "Schedule confirmation - database migration",
+      "body": "Hello Ahmed,\n\nYour appointment for Monday, 9:00 AM has been confirmed. If you need to change the time, please use the booking page you normally visit or call the number shown on your confirmation receipt.\n\nWe look forward to seeing you.\n\nKind regards,\nAppointments Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-131",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-031",
+      "label": "legitimate",
+      "subject": "Invoice status update - Q3 planning",
+      "body": "Hello Maya,\n\nWe have received invoice #4330 and it is being processed according to the standard payment schedule. You can view its status in the vendor portal using your existing bookmark. Please contact Accounts Payable if any information needs correction.\n\nRegards,\nFinance Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-004",
+      "label": "legitimate",
+      "subject": "Receipt for your recent purchase - client onboarding",
+      "body": "Hello Daniel,\n\nThis is a receipt for your recent order. The order summary is available in your account under Orders. If you have questions about the purchase, please contact the support team using the contact details on our official website.\n\nThank you,\nCustomer Support",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-160",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-016",
+      "label": "legitimate",
+      "subject": "Project deadline clarified - database migration",
+      "body": "Hi Ahmed,\n\nThe deadline for the database migration deliverable is Monday, 9:00 AM. This is a planning reminder only. Please speak with your project lead if the date conflicts with your current assignments.\n\nThanks,\nRiley",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-043",
+      "label": "legitimate",
+      "subject": "Reminder: team check-in - mobile app release",
+      "body": "Hello team,\n\nA friendly reminder that our regular check-in is scheduled for Wednesday at 1:00 PM. We will review progress, blockers, and the next milestones for the mobile app release workstream.\n\nFeel free to send agenda items before the meeting.\n\nThanks,\nTaylor\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-127",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-187",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-163",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-048",
+      "label": "legitimate",
+      "subject": "Document approval completed",
+      "body": "Hi James,\n\nThe support handover document has completed the normal review process. The approved copy is saved in the team's shared folder. This message is for your records; no further action is required unless you notice an issue.\n\nThanks,\nAvery",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-111",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-006",
+      "label": "legitimate",
+      "subject": "Schedule confirmation",
+      "body": "Hello Ahmed,\n\nYour appointment for Monday, 9:00 AM has been confirmed. If you need to change the time, please use the booking page you normally visit or call the number shown on your confirmation receipt.\n\nWe look forward to seeing you.\n\nKind regards,\nAppointments Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-195",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-038",
+      "label": "legitimate",
+      "subject": "New colleague introduction",
+      "body": "Hi team,\n\nPlease welcome James, who has joined the support handover group. James will be working with us on upcoming tasks. You can introduce yourself during the team check-in on Wednesday.\n\nBest,\nAvery\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-123",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-013",
+      "label": "legitimate",
+      "subject": "Feedback requested - mobile app release",
+      "body": "Hi Lina,\n\nWe would appreciate your feedback on the mobile app release process. The short survey is available from the internal employee portal. Participation is optional, and responses will be reviewed in aggregate.\n\nThank you,\nPeople Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-037",
+      "label": "legitimate",
+      "subject": "System maintenance completed - marketing review",
+      "body": "Hello,\n\nThe scheduled maintenance has been completed. The service is available again. If you continue to experience a problem, please open a support ticket through the normal help center.\n\nRegards,\nIT Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-154",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-070",
+      "label": "legitimate",
+      "subject": "Training materials available - training session",
+      "body": "Hi Alex,\n\nThe materials from today's training session training session are now available in the learning portal. You can access them the same way you normally sign in. The slides include the examples we reviewed and a short practice exercise.\n\nBest,\nLearning Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-062",
+      "label": "legitimate",
+      "subject": "Updated project document",
+      "body": "Hi Omar,\n\nI made the edits we discussed to the website redesign document. The revised version is available in our usual shared workspace. No action is needed today; please add comments whenever you have time.\n\nRegards,\nMorgan\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-196",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-033",
+      "label": "legitimate",
+      "subject": "Feedback requested",
+      "body": "Hi Lina,\n\nWe would appreciate your feedback on the mobile app release process. The short survey is available from the internal employee portal. Participation is optional, and responses will be reviewed in aggregate.\n\nThank you,\nPeople Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-173",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-172",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-061",
+      "label": "legitimate",
+      "subject": "Meeting notes and next steps - Q3 planning",
+      "body": "Hello Maya,\n\nThanks for joining the Q3 planning meeting. I have attached the notes and listed the agreed actions below. Please review them when you have a chance and let me know if I missed anything.\n\nOur next check-in is Monday at 9:00 AM.\n\nBest,\nAlex",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-011",
+      "label": "legitimate",
+      "subject": "Invoice status update",
+      "body": "Hello Maya,\n\nWe have received invoice #4310 and it is being processed according to the standard payment schedule. You can view its status in the vendor portal using your existing bookmark. Please contact Accounts Payable if any information needs correction.\n\nRegards,\nFinance Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-145",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-161",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-053",
+      "label": "legitimate",
+      "subject": "Feedback requested",
+      "body": "Hi Lina,\n\nWe would appreciate your feedback on the mobile app release process. The short survey is available from the internal employee portal. Participation is optional, and responses will be reviewed in aggregate.\n\nThank you,\nPeople Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-126",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-107",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-074",
+      "label": "legitimate",
+      "subject": "Delivery update",
+      "body": "Hello Daniel,\n\nYour parcel is currently in transit. The carrier's official tracking page has the latest delivery estimate. If you were not expecting a parcel, you can ignore this message and check directly with the retailer through its official website.\n\nRegards,\nDelivery Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-114",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-106",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-096",
+      "label": "legitimate",
+      "subject": "Project deadline clarified",
+      "body": "Hi Ahmed,\n\nThe deadline for the database migration deliverable is Monday, 9:00 AM. This is a planning reminder only. Please speak with your project lead if the date conflicts with your current assignments.\n\nThanks,\nRiley",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-104",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-146",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-044",
+      "label": "legitimate",
+      "subject": "Receipt for your recent purchase",
+      "body": "Hello Daniel,\n\nThis is a receipt for your recent order. The order summary is available in your account under Orders. If you have questions about the purchase, please contact the support team using the contact details on our official website.\n\nThank you,\nCustomer Support",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-001",
+      "label": "legitimate",
+      "subject": "Meeting notes and next steps - Q3 planning",
+      "body": "Hello Maya,\n\nThanks for joining the Q3 planning meeting. I have attached the notes and listed the agreed actions below. Please review them when you have a chance and let me know if I missed anything.\n\nOur next check-in is Monday at 9:00 AM.\n\nBest,\nAlex",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-162",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-193",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-017",
+      "label": "legitimate",
+      "subject": "System maintenance completed",
+      "body": "Hello,\n\nThe scheduled maintenance has been completed. The service is available again. If you continue to experience a problem, please open a support ticket through the normal help center.\n\nRegards,\nIT Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-081",
+      "label": "legitimate",
+      "subject": "Meeting notes and next steps",
+      "body": "Hello Maya,\n\nThanks for joining the Q3 planning meeting. I have attached the notes and listed the agreed actions below. Please review them when you have a chance and let me know if I missed anything.\n\nOur next check-in is Monday at 9:00 AM.\n\nBest,\nAlex",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-103",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-039",
+      "label": "legitimate",
+      "subject": "Expense report received",
+      "body": "Hello Huda,\n\nYour expense report has been received. Finance will review it under the usual reimbursement process. You can see the status in the expense system; please do not send card numbers or account passwords by email.\n\nRegards,\nFinance\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-157",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-177",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-136",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-079",
+      "label": "legitimate",
+      "subject": "Expense report received - budget proposal",
+      "body": "Hello Huda,\n\nYour expense report has been received. Finance will review it under the usual reimbursement process. You can see the status in the expense system; please do not send card numbers or account passwords by email.\n\nRegards,\nFinance\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-116",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-020",
+      "label": "legitimate",
+      "subject": "Service feedback follow-up",
+      "body": "Hi Alex,\n\nThank you for contacting our team. We have added your comments to ticket #4319. A support representative will follow up if more information is needed. You can also reply in the existing support portal conversation.\n\nKind regards,\nCustomer Care",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-015",
+      "label": "legitimate",
+      "subject": "Password change confirmation",
+      "body": "Hello Sara,\n\nThe password for your account was changed successfully. If you made this change, no further action is needed. If you did not make it, open the service's official app or type its known website address into your browser and contact support. Do not reply with your password.\n\nSecurity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-178",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-147",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-180",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-066",
+      "label": "legitimate",
+      "subject": "Schedule confirmation",
+      "body": "Hello Ahmed,\n\nYour appointment for Monday, 9:00 AM has been confirmed. If you need to change the time, please use the booking page you normally visit or call the number shown on your confirmation receipt.\n\nWe look forward to seeing you.\n\nKind regards,\nAppointments Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-085",
+      "label": "legitimate",
+      "subject": "Your support request has been received - monthly report",
+      "body": "Hi Sara,\n\nWe have received your support request and created ticket #4384. Our team will review the details during business hours. You can check the ticket's progress by signing in through the service's usual website.\n\nThere is no need to reply with your password or payment details.\n\nRegards,\nSupport Team",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-166",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-047",
+      "label": "legitimate",
+      "subject": "Monthly newsletter",
+      "body": "Hello,\n\nHere is this month's newsletter with product updates, recent articles, and upcoming community events. You can read it whenever convenient. Subscription preferences can be changed from the account settings on our website.\n\nBest,\nCommunity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-105",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-080",
+      "label": "legitimate",
+      "subject": "Service feedback follow-up",
+      "body": "Hi Alex,\n\nThank you for contacting our team. We have added your comments to ticket #4379. A support representative will follow up if more information is needed. You can also reply in the existing support portal conversation.\n\nKind regards,\nCustomer Care",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-055",
+      "label": "legitimate",
+      "subject": "Password change confirmation - monthly report",
+      "body": "Hello Sara,\n\nThe password for your account was changed successfully. If you made this change, no further action is needed. If you did not make it, open the service's official app or type its known website address into your browser and contact support. Do not reply with your password.\n\nSecurity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-197",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-086",
+      "label": "legitimate",
+      "subject": "Schedule confirmation",
+      "body": "Hello Ahmed,\n\nYour appointment for Monday, 9:00 AM has been confirmed. If you need to change the time, please use the booking page you normally visit or call the number shown on your confirmation receipt.\n\nWe look forward to seeing you.\n\nKind regards,\nAppointments Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-119",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-110",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-134",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-143",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-034",
+      "label": "legitimate",
+      "subject": "Delivery update - client onboarding",
+      "body": "Hello Daniel,\n\nYour parcel is currently in transit. The carrier's official tracking page has the latest delivery estimate. If you were not expecting a parcel, you can ignore this message and check directly with the retailer through its official website.\n\nRegards,\nDelivery Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-019",
+      "label": "legitimate",
+      "subject": "Expense report received - budget proposal",
+      "body": "Hello Huda,\n\nYour expense report has been received. Finance will review it under the usual reimbursement process. You can see the status in the expense system; please do not send card numbers or account passwords by email.\n\nRegards,\nFinance\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-141",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-124",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-176",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-064",
+      "label": "legitimate",
+      "subject": "Receipt for your recent purchase - client onboarding",
+      "body": "Hello Daniel,\n\nThis is a receipt for your recent order. The order summary is available in your account under Orders. If you have questions about the purchase, please contact the support team using the contact details on our official website.\n\nThank you,\nCustomer Support",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-084",
+      "label": "legitimate",
+      "subject": "Receipt for your recent purchase",
+      "body": "Hello Daniel,\n\nThis is a receipt for your recent order. The order summary is available in your account under Orders. If you have questions about the purchase, please contact the support team using the contact details on our official website.\n\nThank you,\nCustomer Support",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-149",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-101",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-156",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-073",
+      "label": "legitimate",
+      "subject": "Feedback requested - mobile app release",
+      "body": "Hi Lina,\n\nWe would appreciate your feedback on the mobile app release process. The short survey is available from the internal employee portal. Participation is optional, and responses will be reviewed in aggregate.\n\nThank you,\nPeople Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-028",
+      "label": "legitimate",
+      "subject": "Document approval completed - support handover",
+      "body": "Hi James,\n\nThe support handover document has completed the normal review process. The approved copy is saved in the team's shared folder. This message is for your records; no further action is required unless you notice an issue.\n\nThanks,\nAvery",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-185",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-113",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-052",
+      "label": "legitimate",
+      "subject": "Holiday office hours - website redesign",
+      "body": "Hello,\n\nPlease note that office hours will be reduced on the upcoming public holiday. Regular hours will resume on the next business day. For urgent support, use the normal help desk channel listed on the company intranet.\n\nBest,\nOperations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-175",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-005",
+      "label": "legitimate",
+      "subject": "Your support request has been received",
+      "body": "Hi Sara,\n\nWe have received your support request and created ticket #4304. Our team will review the details during business hours. You can check the ticket's progress by signing in through the service's usual website.\n\nThere is no need to reply with your password or payment details.\n\nRegards,\nSupport Team",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-030",
+      "label": "legitimate",
+      "subject": "Training materials available",
+      "body": "Hi Alex,\n\nThe materials from today's training session training session are now available in the learning portal. You can access them the same way you normally sign in. The slides include the examples we reviewed and a short practice exercise.\n\nBest,\nLearning Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-184",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-100",
+      "label": "legitimate",
+      "subject": "Service feedback follow-up - training session",
+      "body": "Hi Alex,\n\nThank you for contacting our team. We have added your comments to ticket #4399. A support representative will follow up if more information is needed. You can also reply in the existing support portal conversation.\n\nKind regards,\nCustomer Care",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-099",
+      "label": "legitimate",
+      "subject": "Expense report received",
+      "body": "Hello Huda,\n\nYour expense report has been received. Finance will review it under the usual reimbursement process. You can see the status in the expense system; please do not send card numbers or account passwords by email.\n\nRegards,\nFinance\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-132",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-125",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-199",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-135",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-179",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-121",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-035",
+      "label": "legitimate",
+      "subject": "Password change confirmation",
+      "body": "Hello Sara,\n\nThe password for your account was changed successfully. If you made this change, no further action is needed. If you did not make it, open the service's official app or type its known website address into your browser and contact support. Do not reply with your password.\n\nSecurity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-049",
+      "label": "legitimate",
+      "subject": "Office maintenance notice - budget proposal",
+      "body": "Hello everyone,\n\nFacilities will carry out routine maintenance in Meeting Room B on Thursday. The work is expected to take about one hour. Please use another available room during that period.\n\nThank you for your patience,\nFacilities",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-170",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-139",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-150",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-133",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-128",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-022",
+      "label": "legitimate",
+      "subject": "Updated project document - website redesign",
+      "body": "Hi Omar,\n\nI made the edits we discussed to the website redesign document. The revised version is available in our usual shared workspace. No action is needed today; please add comments whenever you have time.\n\nRegards,\nMorgan\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-082",
+      "label": "legitimate",
+      "subject": "Updated project document - website redesign",
+      "body": "Hi Omar,\n\nI made the edits we discussed to the website redesign document. The revised version is available in our usual shared workspace. No action is needed today; please add comments whenever you have time.\n\nRegards,\nMorgan\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-078",
+      "label": "legitimate",
+      "subject": "New colleague introduction",
+      "body": "Hi team,\n\nPlease welcome James, who has joined the support handover group. James will be working with us on upcoming tasks. You can introduce yourself during the team check-in on Wednesday.\n\nBest,\nAvery\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-010",
+      "label": "legitimate",
+      "subject": "Training materials available - training session",
+      "body": "Hi Alex,\n\nThe materials from today's training session training session are now available in the learning portal. You can access them the same way you normally sign in. The slides include the examples we reviewed and a short practice exercise.\n\nBest,\nLearning Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-083",
+      "label": "legitimate",
+      "subject": "Reminder: team check-in",
+      "body": "Hello team,\n\nA friendly reminder that our regular check-in is scheduled for Wednesday at 1:00 PM. We will review progress, blockers, and the next milestones for the mobile app release workstream.\n\nFeel free to send agenda items before the meeting.\n\nThanks,\nTaylor\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-165",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-120",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-090",
+      "label": "legitimate",
+      "subject": "Training materials available",
+      "body": "Hi Alex,\n\nThe materials from today's training session training session are now available in the learning portal. You can access them the same way you normally sign in. The slides include the examples we reviewed and a short practice exercise.\n\nBest,\nLearning Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-069",
+      "label": "legitimate",
+      "subject": "Office maintenance notice",
+      "body": "Hello everyone,\n\nFacilities will carry out routine maintenance in Meeting Room B on Thursday. The work is expected to take about one hour. Please use another available room during that period.\n\nThank you for your patience,\nFacilities",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-054",
+      "label": "legitimate",
+      "subject": "Delivery update",
+      "body": "Hello Daniel,\n\nYour parcel is currently in transit. The carrier's official tracking page has the latest delivery estimate. If you were not expecting a parcel, you can ignore this message and check directly with the retailer through its official website.\n\nRegards,\nDelivery Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-091",
+      "label": "legitimate",
+      "subject": "Invoice status update - Q3 planning",
+      "body": "Hello Maya,\n\nWe have received invoice #4390 and it is being processed according to the standard payment schedule. You can view its status in the vendor portal using your existing bookmark. Please contact Accounts Payable if any information needs correction.\n\nRegards,\nFinance Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-095",
+      "label": "legitimate",
+      "subject": "Password change confirmation",
+      "body": "Hello Sara,\n\nThe password for your account was changed successfully. If you made this change, no further action is needed. If you did not make it, open the service's official app or type its known website address into your browser and contact support. Do not reply with your password.\n\nSecurity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-042",
+      "label": "legitimate",
+      "subject": "Updated project document",
+      "body": "Hi Omar,\n\nI made the edits we discussed to the website redesign document. The revised version is available in our usual shared workspace. No action is needed today; please add comments whenever you have time.\n\nRegards,\nMorgan\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-094",
+      "label": "legitimate",
+      "subject": "Delivery update - client onboarding",
+      "body": "Hello Daniel,\n\nYour parcel is currently in transit. The carrier's official tracking page has the latest delivery estimate. If you were not expecting a parcel, you can ignore this message and check directly with the retailer through its official website.\n\nRegards,\nDelivery Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-117",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-200",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-158",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-026",
+      "label": "legitimate",
+      "subject": "Schedule confirmation",
+      "body": "Hello Ahmed,\n\nYour appointment for Monday, 9:00 AM has been confirmed. If you need to change the time, please use the booking page you normally visit or call the number shown on your confirmation receipt.\n\nWe look forward to seeing you.\n\nKind regards,\nAppointments Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-181",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-148",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-075",
+      "label": "legitimate",
+      "subject": "Password change confirmation",
+      "body": "Hello Sara,\n\nThe password for your account was changed successfully. If you made this change, no further action is needed. If you did not make it, open the service's official app or type its known website address into your browser and contact support. Do not reply with your password.\n\nSecurity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-059",
+      "label": "legitimate",
+      "subject": "Expense report received",
+      "body": "Hello Huda,\n\nYour expense report has been received. Finance will review it under the usual reimbursement process. You can see the status in the expense system; please do not send card numbers or account passwords by email.\n\nRegards,\nFinance\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-153",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-018",
+      "label": "legitimate",
+      "subject": "New colleague introduction",
+      "body": "Hi team,\n\nPlease welcome James, who has joined the support handover group. James will be working with us on upcoming tasks. You can introduce yourself during the team check-in on Wednesday.\n\nBest,\nAvery\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-050",
+      "label": "legitimate",
+      "subject": "Training materials available",
+      "body": "Hi Alex,\n\nThe materials from today's training session training session are now available in the learning portal. You can access them the same way you normally sign in. The slides include the examples we reviewed and a short practice exercise.\n\nBest,\nLearning Team\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-093",
+      "label": "legitimate",
+      "subject": "Feedback requested",
+      "body": "Hi Lina,\n\nWe would appreciate your feedback on the mobile app release process. The short survey is available from the internal employee portal. Participation is optional, and responses will be reviewed in aggregate.\n\nThank you,\nPeople Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-076",
+      "label": "legitimate",
+      "subject": "Project deadline clarified - database migration",
+      "body": "Hi Ahmed,\n\nThe deadline for the database migration deliverable is Monday, 9:00 AM. This is a planning reminder only. Please speak with your project lead if the date conflicts with your current assignments.\n\nThanks,\nRiley",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-142",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-021",
+      "label": "legitimate",
+      "subject": "Meeting notes and next steps",
+      "body": "Hello Maya,\n\nThanks for joining the Q3 planning meeting. I have attached the notes and listed the agreed actions below. Please review them when you have a chance and let me know if I missed anything.\n\nOur next check-in is Monday at 9:00 AM.\n\nBest,\nAlex",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-097",
+      "label": "legitimate",
+      "subject": "System maintenance completed - marketing review",
+      "body": "Hello,\n\nThe scheduled maintenance has been completed. The service is available again. If you continue to experience a problem, please open a support ticket through the normal help center.\n\nRegards,\nIT Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-032",
+      "label": "legitimate",
+      "subject": "Holiday office hours",
+      "body": "Hello,\n\nPlease note that office hours will be reduced on the upcoming public holiday. Regular hours will resume on the next business day. For urgent support, use the normal help desk channel listed on the company intranet.\n\nBest,\nOperations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-138",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-118",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-012",
+      "label": "legitimate",
+      "subject": "Holiday office hours",
+      "body": "Hello,\n\nPlease note that office hours will be reduced on the upcoming public holiday. Regular hours will resume on the next business day. For urgent support, use the normal help desk channel listed on the company intranet.\n\nBest,\nOperations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-068",
+      "label": "legitimate",
+      "subject": "Document approval completed",
+      "body": "Hi James,\n\nThe support handover document has completed the normal review process. The approved copy is saved in the team's shared folder. This message is for your records; no further action is required unless you notice an issue.\n\nThanks,\nAvery",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-089",
+      "label": "legitimate",
+      "subject": "Office maintenance notice",
+      "body": "Hello everyone,\n\nFacilities will carry out routine maintenance in Meeting Room B on Thursday. The work is expected to take about one hour. Please use another available room during that period.\n\nThank you for your patience,\nFacilities",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-092",
+      "label": "legitimate",
+      "subject": "Holiday office hours",
+      "body": "Hello,\n\nPlease note that office hours will be reduced on the upcoming public holiday. Regular hours will resume on the next business day. For urgent support, use the normal help desk channel listed on the company intranet.\n\nBest,\nOperations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-025",
+      "label": "legitimate",
+      "subject": "Your support request has been received - monthly report",
+      "body": "Hi Sara,\n\nWe have received your support request and created ticket #4324. Our team will review the details during business hours. You can check the ticket's progress by signing in through the service's usual website.\n\nThere is no need to reply with your password or payment details.\n\nRegards,\nSupport Team",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-098",
+      "label": "legitimate",
+      "subject": "New colleague introduction",
+      "body": "Hi team,\n\nPlease welcome James, who has joined the support handover group. James will be working with us on upcoming tasks. You can introduce yourself during the team check-in on Wednesday.\n\nBest,\nAvery\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-183",
+      "label": "phishing",
+      "subject": "Payroll issue: confirm bank details - Response needed today",
+      "body": "Dear employee,\n\nA payroll processing error has been found. To receive your salary on time, submit your bank account number, card details, and online banking password using this form:\nhttp://payroll-fix.example.com/employee\n\nDo not contact HR because this is an automated urgent process.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-191",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-087",
+      "label": "legitimate",
+      "subject": "Monthly newsletter",
+      "body": "Hello,\n\nHere is this month's newsletter with product updates, recent articles, and upcoming community events. You can read it whenever convenient. Subscription preferences can be changed from the account settings on our website.\n\nBest,\nCommunity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-182",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-040",
+      "label": "legitimate",
+      "subject": "Service feedback follow-up - training session",
+      "body": "Hi Alex,\n\nThank you for contacting our team. We have added your comments to ticket #4339. A support representative will follow up if more information is needed. You can also reply in the existing support portal conversation.\n\nKind regards,\nCustomer Care",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-169",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-088",
+      "label": "legitimate",
+      "subject": "Document approval completed - support handover",
+      "body": "Hi James,\n\nThe support handover document has completed the normal review process. The approved copy is saved in the team's shared folder. This message is for your records; no further action is required unless you notice an issue.\n\nThanks,\nAvery",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-186",
+      "label": "phishing",
+      "subject": "Final warning: account closure",
+      "body": "FINAL NOTICE,\n\nYour account has violated our security policy. It will be permanently closed unless you confirm your password and identity now. Use this unverified page:\nhttp://secure-review.example.com/confirm\n\nAct within 15 minutes. Do not ignore this message.",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-041",
+      "label": "legitimate",
+      "subject": "Meeting notes and next steps",
+      "body": "Hello Maya,\n\nThanks for joining the Q3 planning meeting. I have attached the notes and listed the agreed actions below. Please review them when you have a chance and let me know if I missed anything.\n\nOur next check-in is Monday at 9:00 AM.\n\nBest,\nAlex",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-002",
+      "label": "legitimate",
+      "subject": "Updated project document",
+      "body": "Hi Omar,\n\nI made the edits we discussed to the website redesign document. The revised version is available in our usual shared workspace. No action is needed today; please add comments whenever you have time.\n\nRegards,\nMorgan\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-072",
+      "label": "legitimate",
+      "subject": "Holiday office hours",
+      "body": "Hello,\n\nPlease note that office hours will be reduced on the upcoming public holiday. Regular hours will resume on the next business day. For urgent support, use the normal help desk channel listed on the company intranet.\n\nBest,\nOperations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-151",
+      "label": "phishing",
+      "subject": "URGENT: Verify your account now",
+      "body": "Dear customer,\n\nWe detected unusual activity and your account will be restricted today. Verify your identity immediately using the link below to avoid losing access:\nhttp://account-check.example.com/verify\n\nEnter your username, password, and recovery details. Failure to act within 2 hours will result in permanent suspension.\n\nSecurity Department",
+      "category": "credential_theft",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-115",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-057",
+      "label": "legitimate",
+      "subject": "System maintenance completed",
+      "body": "Hello,\n\nThe scheduled maintenance has been completed. The service is available again. If you continue to experience a problem, please open a support ticket through the normal help center.\n\nRegards,\nIT Operations",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-108",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-192",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-167",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Unpaid delivery fee",
+      "body": "Dear recipient,\n\nYour package is being held because a small delivery fee is unpaid. Pay now with your card details to arrange release:\nhttp://parcel-fee.example.com/pay\n\nIf payment is not received today, the parcel will be returned. Reply with your card number if the page does not work.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-051",
+      "label": "legitimate",
+      "subject": "Invoice status update",
+      "body": "Hello Maya,\n\nWe have received invoice #4350 and it is being processed according to the standard payment schedule. You can view its status in the vendor portal using your existing bookmark. Please contact Accounts Payable if any information needs correction.\n\nRegards,\nFinance Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-144",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-198",
+      "label": "phishing",
+      "subject": "IT helpdesk password reset - Response needed today",
+      "body": "IT NOTICE:\n\nYour password has expired. To prevent account deactivation, reply to this email with your current password and the one-time code sent to your phone. Alternatively, use:\nhttp://it-password.example.com/reset\n\nThis is mandatory and must be completed immediately.",
+      "category": "payment_scam",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-155",
+      "label": "phishing",
+      "subject": "Document shared: sign in required",
+      "body": "Hello,\n\nA confidential document has been shared with you. The preview is available only after you sign in again. Enter your company email and password at this page:\nhttp://docs-access.example.com/login\n\nYour access will be deleted if you do not complete verification immediately.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-130",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-060",
+      "label": "legitimate",
+      "subject": "Service feedback follow-up",
+      "body": "Hi Alex,\n\nThank you for contacting our team. We have added your comments to ticket #4359. A support representative will follow up if more information is needed. You can also reply in the existing support portal conversation.\n\nKind regards,\nCustomer Care",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-056",
+      "label": "legitimate",
+      "subject": "Project deadline clarified",
+      "body": "Hi Ahmed,\n\nThe deadline for the database migration deliverable is Monday, 9:00 AM. This is a planning reminder only. Please speak with your project lead if the date conflicts with your current assignments.\n\nThanks,\nRiley",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-024",
+      "label": "legitimate",
+      "subject": "Receipt for your recent purchase",
+      "body": "Hello Daniel,\n\nThis is a receipt for your recent order. The order summary is available in your account under Orders. If you have questions about the purchase, please contact the support team using the contact details on our official website.\n\nThank you,\nCustomer Support",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-008",
+      "label": "legitimate",
+      "subject": "Document approval completed",
+      "body": "Hi James,\n\nThe support handover document has completed the normal review process. The approved copy is saved in the team's shared folder. This message is for your records; no further action is required unless you notice an issue.\n\nThanks,\nAvery",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-009",
+      "label": "legitimate",
+      "subject": "Office maintenance notice",
+      "body": "Hello everyone,\n\nFacilities will carry out routine maintenance in Meeting Room B on Thursday. The work is expected to take about one hour. Please use another available room during that period.\n\nThank you for your patience,\nFacilities",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-109",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-152",
+      "label": "phishing",
+      "subject": "ACTION REQUIRED: Your mailbox is almost full",
+      "body": "Hello user,\n\nYour mailbox is over its storage limit. Messages will stop arriving unless you upgrade your mailbox right away. Sign in here and confirm your password and payment information:\nhttp://mailbox-quota.example.com/upgrade\n\nThis request expires in 30 minutes.",
+      "category": "urgency",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-023",
+      "label": "legitimate",
+      "subject": "Reminder: team check-in",
+      "body": "Hello team,\n\nA friendly reminder that our regular check-in is scheduled for Wednesday at 1:00 PM. We will review progress, blockers, and the next milestones for the mobile app release workstream.\n\nFeel free to send agenda items before the meeting.\n\nThanks,\nTaylor\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-140",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-174",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-027",
+      "label": "legitimate",
+      "subject": "Monthly newsletter",
+      "body": "Hello,\n\nHere is this month's newsletter with product updates, recent articles, and upcoming community events. You can read it whenever convenient. Subscription preferences can be changed from the account settings on our website.\n\nBest,\nCommunity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-189",
+      "label": "phishing",
+      "subject": "Invoice overdue: open attachment",
+      "body": "Dear accounts team,\n\nAn invoice is overdue and legal action may begin today. Open the attached file and enable macros to view the payment instructions. Then use the link below to enter your banking credentials:\nhttp://invoice-review.example.com/open\n\nUrgent action required.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-036",
+      "label": "legitimate",
+      "subject": "Project deadline clarified",
+      "body": "Hi Ahmed,\n\nThe deadline for the database migration deliverable is Monday, 9:00 AM. This is a planning reminder only. Please speak with your project lead if the date conflicts with your current assignments.\n\nThanks,\nRiley",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-058",
+      "label": "legitimate",
+      "subject": "New colleague introduction - support handover",
+      "body": "Hi team,\n\nPlease welcome James, who has joined the support handover group. James will be working with us on upcoming tasks. You can introduce yourself during the team check-in on Wednesday.\n\nBest,\nAvery\n\nPlease let me know if you need any clarification.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-063",
+      "label": "legitimate",
+      "subject": "Reminder: team check-in",
+      "body": "Hello team,\n\nA friendly reminder that our regular check-in is scheduled for Wednesday at 1:00 PM. We will review progress, blockers, and the next milestones for the mobile app release workstream.\n\nFeel free to send agenda items before the meeting.\n\nThanks,\nTaylor\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-071",
+      "label": "legitimate",
+      "subject": "Invoice status update",
+      "body": "Hello Maya,\n\nWe have received invoice #4370 and it is being processed according to the standard payment schedule. You can view its status in the vendor portal using your existing bookmark. Please contact Accounts Payable if any information needs correction.\n\nRegards,\nFinance Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-190",
+      "label": "phishing",
+      "subject": "Security alert: unusual login",
+      "body": "We noticed a login from an unknown location. Your account is locked. Restore access by entering your username, password, and verification code at:\nhttp://identity-check.example.com/unlock\n\nYou have 10 minutes before all files are deleted.",
+      "category": "account_threat",
+      "expected_risk": "high"
+    },
+    {
+      "id": "EMAIL-007",
+      "label": "legitimate",
+      "subject": "Monthly newsletter - marketing review",
+      "body": "Hello,\n\nHere is this month's newsletter with product updates, recent articles, and upcoming community events. You can read it whenever convenient. Subscription preferences can be changed from the account settings on our website.\n\nBest,\nCommunity Team\n\nThank you for your time.",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-029",
+      "label": "legitimate",
+      "subject": "Office maintenance notice",
+      "body": "Hello everyone,\n\nFacilities will carry out routine maintenance in Meeting Room B on Thursday. The work is expected to take about one hour. Please use another available room during that period.\n\nThank you for your patience,\nFacilities",
+      "category": "normal_business",
+      "expected_risk": "low"
+    },
+    {
+      "id": "EMAIL-164",
+      "label": "phishing",
+      "subject": "You have won a prize",
+      "body": "Congratulations!\n\nYour email address has been selected to receive a valuable prize. Claim it today by opening the link and paying a small release fee. Provide your full name, address, card number, and security code:\nhttp://winner-claim.example.com/reward\n\nOffer expires in 1 hour.\n\nFailure to follow these instructions may cause permanent account loss.",
+      "category": "impersonation",
+      "expected_risk": "high"
+    }
+  ]
+}

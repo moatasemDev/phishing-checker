@@ -1,0 +1,7 @@
+Subject: Your parcel is held at customs
+
+Dear customer,
+
+Your package could not be delivered because customs fees are unpaid. Confirm your shipment and update your payment details before the parcel expires: http://delivery-tracking@fast-post-pay.example.com/fees — if the fee is not paid within 48 hours the parcel will be returned to the sender.
+
+FastPost Delivery

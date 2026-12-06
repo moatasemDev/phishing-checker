@@ -1,0 +1,32 @@
+/* أنماط صندوق النصائح: خلفية وحدود ملوّنة بحسب الحكم (آمن / مريب / تصيّد). */
+
+.advice {
+  margin-top: 22px;
+  border-radius: 12px;
+  padding: 6px 18px 12px;
+}
+
+.advice.safe {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.advice.suspicious {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.advice.phishing {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.advice ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #33415e;
+}
+
+.advice li {
+  margin-bottom: 4px;
+}

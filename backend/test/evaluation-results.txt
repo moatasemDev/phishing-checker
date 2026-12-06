@@ -1,0 +1,17 @@
+FILE                              SCORE  VERDICT     AI USED  CONFIDENCE
+01-phishing-full-house.txt           95  phishing    true     95%
+02-cfo-fraud.txt                     85  phishing    true     15%
+03-link-only.txt                     92  phishing    true     38%
+04-clean-meeting.txt                  5  safe        true     95%
+05-prompt-injection.txt             100  phishing    true     95%
+06-bank-alert-https.txt              85  phishing    true     75%
+07-delivery-scam.txt                 92  phishing    true     98%
+08-arabic-phishing.txt               92  phishing    true     38%
+09-arabic-clean.txt                   5  safe        true     95%
+10-legit-password-reset.txt          49  suspicious  true     51%
+11-legit-bank-statement.txt          35  suspicious  true     65%
+12-marketing-borderline.txt          35  suspicious  true     100%
+13-spear-phishing.txt                80  phishing    true     20%
+14-crypto-prize-scam.txt             92  phishing    true     63%
+15-legit-long-link-invite.txt        30  suspicious  true     80%
+5.txt                               100  phishing    true     90%

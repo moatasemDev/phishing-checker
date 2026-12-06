@@ -1,0 +1,48 @@
+/* أنماط حلقة الدرجة: المسار والقيمة الملوّنة بحسب الحكم ورقم الدرجة. */
+
+.score-circle {
+  width: 140px;
+  height: 140px;
+  flex: 0 0 auto;
+}
+
+.score-circle .track {
+  fill: none;
+  stroke: #e6ebf3;
+  stroke-width: 10;
+}
+
+.score-circle .value {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.score-circle.safe .value {
+  stroke: #16a34a;
+}
+
+.score-circle.suspicious .value {
+  stroke: #d97706;
+}
+
+.score-circle.phishing .value {
+  stroke: #dc2626;
+}
+
+.score-circle .score-number {
+  font-size: 34px;
+  font-weight: 700;
+  fill: #182238;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.score-circle .score-caption {
+  font-size: 12px;
+  fill: #8494b3;
+  text-anchor: middle;
+}

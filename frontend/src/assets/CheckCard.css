@@ -1,0 +1,42 @@
+/* أنماط بطاقة الإشارة الواحدة: هادئة عند السلامة، ومحمرّة عند الإصابة. */
+
+.check-card {
+  border: 1px solid #e2e8f2;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fbfcfe;
+}
+
+.check-card.hit {
+  border-color: #fecaca;
+  background: #fff7f7;
+}
+
+.check-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.check-label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.check-points {
+  font-weight: 700;
+  font-size: 14px;
+  color: #8494b3;
+}
+
+.check-card.hit .check-points {
+  color: #dc2626;
+}
+
+.check-detail {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #5b6b8c;
+  overflow-wrap: anywhere;
+}
